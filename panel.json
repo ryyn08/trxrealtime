@@ -1,14 +1,6 @@
 
-{ 
-  "1gb": { ram: "1000", disk: "1000", cpu: "40", price: 2000 },
-        "2gb": { ram: "2000", disk: "2000", cpu: "60", price: 4000 },
-        "3gb": { ram: "3000", disk: "3000", cpu: "80", price: 6000 },
-        "4gb": { ram: "4000", disk: "4000", cpu: "100", price: 8000 },
-        "5gb": { ram: "5000", disk: "5000", cpu: "120", price: 10000 },
-        "6gb": { ram: "6000", disk: "6000", cpu: "140", price: 12000 },
-        "7gb": { ram: "7000", disk: "7000", cpu: "160", price: 14000 },
-        "8gb": { ram: "8000", disk: "8000", cpu: "180", price: 16000 },
-        "9gb": { ram: "9000", disk: "9000", cpu: "200", price: 18000 },
-        "10gb": { ram: "10000", disk: "10000", cpu: "220", price: 20000 },
-        "unli": { ram: "0", disk: "0", cpu: "0", price: 35000 }
-}
+{
+  "1gb": { "ram": "1000", "disk": "1000", "cpu": "40", "price": 2000, "desc": "Hemat & Stabil" },
+  "5gb": { "ram": "5000", "disk": "5000", "cpu": "120", "price": 10000, "desc": "Paling Laris" },
+  "unli": { "ram": "Unlimited", "disk": "Unlimited", "cpu": "Unlimited", "price": 35000, "desc": "Performa Sultan" }
+} 
